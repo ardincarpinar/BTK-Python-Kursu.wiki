@@ -54,7 +54,7 @@ Yeni API formatında;
 
 Böyle yazdım ama çalıştırınca yine hata mesajı aldım. 
 
-**By kelimesini bri türlü tanımıyor.**
+**By kelimesini bir türlü tanımıyor.**
 
 Bunu 2 gün araştırdım da bulabildim.
 
