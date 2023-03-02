@@ -1,0 +1,73 @@
+# Python öğrenirken karşılaştığım sorunlar ve çözümleri
+
+Merhaba,
+
+https://www.btkakademi.gov.tr/ üzerinden Python öğrenmeye başladım.
+
+Kurs sırasında takıldığım yerler için hem kendime bir not, hem de sizlere bir not olması için buradan karşılaştığım sorunları paylaşıyorum.
+
+Bu arada Python için bilgisayara kurduğum editör Visual Studio Code.
+
+https://code.visualstudio.com/ adresinden indirebilirsiniz.
+
+## ModuleNotFoundError: No module named ‘requests Hatası
+
+**Python öğrenirken requests modülünü yüklediğim halde modül bulunamadı hatası alıyordum.**
+
+Normal de Terminal penceresinde pip install requests dediğimizde modülün çalışması gerekiyor ama bende öyle olmadı.
+
+Eğer sizde ModuleNotFoundError: No module named ‘requests’ hatası alıyorsanız sırasıyla request modülünü böyle yükleyin.
+
+sırasıyla terminal penceresinde
+
+* **pip install requests**
+* **pip3 install requests**
+* **python -m pip install requests**
+* **python3 -m pip install requests**
+
+**yazıp tek tek install yaptığınızda sorun çözülüyor.**
+
+## Beautiful Soup ve bs4 hatası
+
+Beautiful Soup’ta ve bs4′ te de aynı benzer hata ile karşılaştım. 
+Yine bunu da kurarken Terminal penceresine sırasıyla;
+
+* **pip install beautifulsoup4**
+* **pip install bs4**
+* **python3 -m pip install beautifulsoup4**
+* **python3 -m pip install bs4**
+
+yazıp tek tek install yaptığınızda sorun çözülüyor.
+**Bundan dolayı ben artık tüm install'ları bu şekilde yapıyorum. Yoksa hepsinde aynı sorun oluyor.**
+
+## Find Element yeni API kullanımı
+
+![image](https://user-images.githubusercontent.com/126769998/222397806-1f54bc77-8cfd-49d1-bd8d-c89c5f943f70.png)
+
+Kaynak : https://pythoninoffice.com/fixing-attributeerror-webdriver-object-has-no-attribute-find_element_by_xpath/
+
+
+
+Örneğin:
+Yeni API formatında;
+**emailInput = self.browser.find_element(By.NAME, “username”)** şeklinde yazıyormuşsunuz.
+
+Böyle yazdım ama çalıştırınca yine hata mesajı aldım. 
+
+**By kelimesini bri türlü tanımıyor.**
+
+Bunu 2 gün araştırdım da bulabildim.
+
+Yeni API kullanımının çalışması için **mutlaka, "By"'ın import edilmesi gerekliymiş.**
+
+
+## from selenium.webdriver.common.by import By
+
+bu satırı yukarı eklemezseniz kesinlikle çalışmıyor.
+
+Hata ile karşılatıkça buradan yine çözümünü nasıl bulduğumu paylaşmaya çalışacağım...
+
+Kolay gelsin...
+
+
+
