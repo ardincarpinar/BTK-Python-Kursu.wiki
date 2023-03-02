@@ -42,6 +42,11 @@ yazıp tek tek install yaptığınızda sorun çözülüyor.
 
 ## Find Element yeni API kullanımı
 
+Sadık bey kursta eski API ile Find Element kullanımını anlatmış. 
+O nedenle hiçbir örnek çalışmıyor.
+Kodların çalışması için yeni API yazılım formatında yazılması gerekiyor.
+Aşağıdaki tabloda eski ve yeni API yazılım şekilleri gösteriliyor.
+
 ![image](https://user-images.githubusercontent.com/126769998/222397806-1f54bc77-8cfd-49d1-bd8d-c89c5f943f70.png)
 
 Kaynak : https://pythoninoffice.com/fixing-attributeerror-webdriver-object-has-no-attribute-find_element_by_xpath/
@@ -50,20 +55,20 @@ Kaynak : https://pythoninoffice.com/fixing-attributeerror-webdriver-object-has-n
 
 Örneğin:
 Yeni API formatında;
-**emailInput = self.browser.find_element(By.NAME, “username”)** şeklinde yazıyormuşsunuz.
+**emailInput = self.browser.find_element(By.NAME, “username”)** şeklinde yazıyormuşuz.
 
-Böyle yazdım ama çalıştırınca yine hata mesajı aldım. 
+Böyle yazdım ama kodu çalıştırınca yine hata mesajı aldım. 
 
-**By kelimesini bir türlü tanımıyor.**
+**By kelimesini bir türlü tanımıyordu.**
 
-Bunu 2 gün araştırdım da bulabildim.
+Bunu tam 2 gün araştırdım da bulabildim.
 
-Yeni API kullanımının çalışması için **mutlaka, "By"'ın import edilmesi gerekliymiş.**
+Yeni API kullanımının çalışması için **mutlaka, "By"'ın da import edilmesi gerekliymiş.**
 
 
 ## from selenium.webdriver.common.by import By
 
-bu satırı yukarı eklemezseniz kesinlikle çalışmıyor.
+bu satırı yukarı eklemezseniz Find Element yeni API kesinlikle çalışmıyor.
 
 Hata ile karşılatıkça buradan yine çözümünü nasıl bulduğumu paylaşmaya çalışacağım...
 
