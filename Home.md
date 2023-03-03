@@ -105,9 +105,11 @@ Kaynak video : https://www.youtube.com/watch?v=O6Vd-Q3SEbg
 
 
 
-Yine Hata ile karşılatıkça buradan yine çözümünü nasıl bulduğumu paylaşmaya çalışacağım...
+Yine bir hata ile karşılatıkça buradan çözümünü ve nasıl bulduğumu paylaşmaya çalışacağım...
 
-Kolay gelsin... (Son Güncelleme 03.03.2023 10:45)
+Kolay gelsin... 
+
+(Son Güncelleme 03.03.2023 11:12)
 
 
 
