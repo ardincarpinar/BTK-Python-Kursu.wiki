@@ -66,7 +66,7 @@ Bunu tam 2 gün araştırdım da bulabildim.
 Yeni API kullanımının çalışması için **mutlaka, "By"'ın da import edilmesi gerekliymiş.**
 
 
-**## from selenium.webdriver.common.by import By**
+# from selenium.webdriver.common.by import By
 
 bu satırı yukarı eklemezseniz Find Element yeni API kesinlikle çalışmıyor.
 
