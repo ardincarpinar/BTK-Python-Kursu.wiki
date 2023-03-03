@@ -86,7 +86,7 @@ hatası aldım.
 Araştırınca bu hatanın giderilmesi için kurulum sırasında alttaki seçeneğin işaretlenerek kurulması ile ve bağlantı için yazılan kısıma
     **auth_plugin="mysql_native_password"**
 yazılması ile bağlantı sağlayabildim.
-Eğer sizlerde bağlantı kuramıyorsanız bu yöntemi deneyin.
+Eğer sizlerde bağlantı kuramıyorsanız bu yöntemi deneyin. Connection bağlantısını aşağıdaki şekilde yazın.
 
 **connection = mysql.connector.connect(**
 
