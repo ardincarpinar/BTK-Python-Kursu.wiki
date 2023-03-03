@@ -86,15 +86,22 @@ hatası aldım.
 Araştırınca bu hatanın giderilmesi için kurulum sırasında alttaki seçeneğin işaretlenerek kurulması ile ve bağlantı için yazılan kısıma
     **auth_plugin="mysql_native_password"**
 yazılması ile bağlantı sağlayabildim.
-Eğer sizlerde bağlantı kuramıyırsanız bu yöntemi deneyin.
+Eğer sizlerde bağlantı kuramıyorsanız bu yöntemi deneyin.
 
 **connection = mysql.connector.connect(**
+
     **host="localhost",**
+
     **user="root",**
+
     **password="yazığınız parola",**
+
     **database="database ismi",**
+
     **auth_plugin="mysql_native_password"**
+
 **)**
+
 
 Bu çözümü de bu videodan buldum. İzleyerek sizde kurulumu tekrar yapabilirsiniz.
 Kaynak video : https://www.youtube.com/watch?v=O6Vd-Q3SEbg
