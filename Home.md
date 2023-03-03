@@ -88,13 +88,13 @@ Araştırınca bu hatanın giderilmesi için kurulum sırasında alttaki seçene
 yazılması ile bağlantı sağlayabildim.
 Eğer sizlerde bağlantı kuramıyorsanız bu yöntemi deneyin. Connection bağlantısını aşağıdaki şekilde yazın.
 
-**connection = mysql.connector.connect(**
-    **host="localhost",**
-    **user="root",**
-    **password="yazığınız parola",**
-    **database="database ismi",**
-    **auth_plugin="mysql_native_password"**
-**)**
+## connection = mysql.connector.connect(
+##     host="localhost",
+##     user="root",
+##     password="yazığınız parola",
+##     database="database ismi",
+##     auth_plugin="mysql_native_password"
+## )
 
 
 Bu çözümü de bu videodan buldum. İzleyerek sizde kurulumu tekrar yapabilirsiniz.
