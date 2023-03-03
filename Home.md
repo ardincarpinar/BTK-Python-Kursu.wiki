@@ -40,7 +40,7 @@ Yine bunu da kurarken Terminal penceresine sırasıyla;
 yazıp tek tek install yaptığınızda sorun çözülüyor.
 **Bundan dolayı ben artık tüm install'ları bu şekilde yapıyorum. Yoksa hepsinde aynı sorun oluyor.**
 
-**## Find Element yeni API kullanımı**
+# **## Find Element yeni API kullanımı**
 
 Sadık bey kursta eski API ile Find Element kullanımını anlatmış. 
 O nedenle hiçbir örnek çalışmıyor.
