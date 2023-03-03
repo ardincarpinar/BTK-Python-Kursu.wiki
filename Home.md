@@ -40,7 +40,7 @@ Yine bunu da kurarken Terminal penceresine sırasıyla;
 yazıp tek tek install yaptığınızda sorun çözülüyor.
 **Bundan dolayı ben artık tüm install'ları bu şekilde yapıyorum. Yoksa hepsinde aynı sorun oluyor.**
 
-## Find Element yeni API kullanımı
+**## Find Element yeni API kullanımı**
 
 Sadık bey kursta eski API ile Find Element kullanımını anlatmış. 
 O nedenle hiçbir örnek çalışmıyor.
@@ -66,13 +66,44 @@ Bunu tam 2 gün araştırdım da bulabildim.
 Yeni API kullanımının çalışması için **mutlaka, "By"'ın da import edilmesi gerekliymiş.**
 
 
-## from selenium.webdriver.common.by import By
+**## from selenium.webdriver.common.by import By**
 
 bu satırı yukarı eklemezseniz Find Element yeni API kesinlikle çalışmıyor.
 
-Hata ile karşılatıkça buradan yine çözümünü nasıl bulduğumu paylaşmaya çalışacağım...
+***
+## **Authentication plugin 'caching_sha2_password' is not supported HATASI**
 
-Kolay gelsin...
+![image](https://user-images.githubusercontent.com/126769998/222655594-1149ba34-bb36-41bb-ae1a-e25a6a226ebc.png)
+
+SQL SERVER kurulumu yaparken hocamız, bu aşamada üstteki resimdeki RECOMMENDED seçeneği ile server kurulumunu yaptırdı.
+Ama örnekteki gibi kodlama yapıp çalıştırdığımda bir türlü server bağlantısı kuramadım. 
+
+Devamlı,
+
+### **Authentication plugin 'caching_sha2_password' is not supported**
+
+hatası aldım. 
+Araştırınca bu hatanın giderilmesi için kurulum sırasında alttaki seçeneğin işaretlenerek kurulması ile ve bağlantı için yazılan kısıma
+    **auth_plugin="mysql_native_password"**
+yazılması ile bağlantı sağlayabildim.
+Eğer sizlerde bağlantı kuramıyırsanız bu yöntemi deneyin.
+
+**connection = mysql.connector.connect(**
+    **host="localhost",**
+    **user="root",**
+    **password="yazığınız parola",**
+    **database="database ismi",**
+    **auth_plugin="mysql_native_password"**
+**)**
+
+Bu çözümü de bu videodan buldum. İzleyerek sizde kurulumu tekrar yapabilirsiniz.
+Kaynak video : https://www.youtube.com/watch?v=O6Vd-Q3SEbg
+
+
+
+Yine Hata ile karşılatıkça buradan yine çözümünü nasıl bulduğumu paylaşmaya çalışacağım...
+
+Kolay gelsin... (Son Güncelleme 03.03.2023 10:45)
 
 
 
